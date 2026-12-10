@@ -14,7 +14,7 @@ Entonces tenemos varias fases
 - Inception phase: La ia tranforma el objetivo del negocio en requerimientos detallados, historias y unidades a traves de "Mob elaboration" donde el equipo valida las preguntas de la ia y las propuestas
 - Construction Phase: El modelo utiliza el contexto validado de la fase de incepcion y propone una arquitectura logica, modelos de dominio, solucion de codigo y tests
 - Operation phase: La IA aplica el contexto acumulado de las fases anteriores para manejar la infraestructura como codigo y despliegues con la vigilancia del equipo
-![[Pasted image 20261209193227.png]]
+![Flujo de las fases del AI-DLC](./Flujo.png)
 # Core Framework
 ## Artefactos
 ### Intent
