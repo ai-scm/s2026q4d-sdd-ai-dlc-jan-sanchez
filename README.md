@@ -45,3 +45,15 @@ El brown field se refiere a proyectos que ya tienen una base desarrollada y hay 
 - Calidad: Con clarificacion continua el equipo puede construir lo que tiene en mente ya que esta mas alineado con los objetivos del negocio que le brinde el equipo
 - Responsividad del mercado: Ayuda a responder las demandas del mercado con mas velocidad utilizando los feedbacks de los usuarios
 - Experiencia del desarrollador: Transforma las tareas del desarrollador de realizar tareas rutinarias de codigo resolver problemas criticos reduciendo la carga cognitiva de las tareas repetitivas
+
+# BDD, SDD, TDD y AI-DLC: qué son y cuándo utilizarlos
+Estas prácticas y metodologías pueden complementarse; no es necesario elegir solo una. BDD, SDD y TDD ayudan a definir y validar el software desde distintos ángulos, mientras que AI-DLC organiza el ciclo de desarrollo con participación de la IA y validación humana.
+
+| Enfoque | ¿Qué es? | ¿Cuándo utilizarlo? |
+| --- | --- | --- |
+| **BDD (Behavior-Driven Development)** | Desarrollo guiado por el comportamiento. Describe requisitos con ejemplos comprensibles para negocio, desarrollo y pruebas, a menudo usando escenarios *Given/When/Then*. | Cuando hay que alinear al equipo sobre reglas de negocio, comportamientos esperados y criterios de aceptación. |
+| **SDD (Spec-Driven Development)** | Desarrollo guiado por especificaciones. Se acuerdan requisitos y una especificación explícita antes de implementar; esta sirve como referencia para personas y herramientas. | Cuando el alcance, las interfaces o las restricciones deben quedar claros y trazables antes de construir, especialmente si se delega trabajo a agentes de IA. |
+| **TDD (Test-Driven Development)** | Desarrollo guiado por pruebas: se escribe una prueba que falla, se implementa lo mínimo para hacerla pasar y luego se refactoriza. | Cuando se necesita feedback rápido y regresiones controladas, por ejemplo en lógica de dominio, algoritmos o código con requisitos verificables. |
+| **AI-DLC (AI-Driven Development Life Cycle)** | Ciclo de desarrollo guiado por IA: la IA elabora planes y propuestas, mientras el equipo aporta contexto, resuelve dudas y valida antes de implementar. Es iterativo e incluye inception, construction y operation. | Cuando se quiere incorporar IA a la planificación, construcción y operación, tanto en proyectos green-field como brown-field, manteniendo revisión humana. |
+
+**En conjunto:** SDD puede aportar la especificación, BDD convertir comportamientos clave en ejemplos compartidos y TDD guiar su implementación con pruebas. AI-DLC puede coordinar ese trabajo de extremo a extremo; la combinación depende del problema y del nivel de riesgo.

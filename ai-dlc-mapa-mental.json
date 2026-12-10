@@ -1,0 +1,73 @@
+{
+  "title": "AI-DLC: desarrollo de software guiado por IA",
+  "branches": [
+    {
+      "label": "Propósito y enfoque",
+      "children": [
+        "Introduce IA en el ciclo de desarrollo",
+        "Iterativo: refina y adapta continuamente",
+        "Busca valor de negocio y entrega continua"
+      ]
+    },
+    {
+      "label": "Cómo funciona",
+      "children": [
+        "La IA propone plan, preguntas y solución",
+        "El equipo aporta contexto y aclara dudas",
+        "Las personas validan antes de implementar"
+      ]
+    },
+    {
+      "label": "Fases",
+      "children": [
+        "Inception: objetivos, requisitos e historias",
+        "Construction: dominio, arquitectura, código y tests",
+        "Operation: infraestructura como código y despliegues"
+      ]
+    },
+    {
+      "label": "Core framework",
+      "children": [
+        "Intent: propósito u objetivo inicial",
+        "Unit: trabajo cohesivo que entrega valor",
+        "Bolt: ciclo corto e intenso, de horas o días",
+        "Diseño de dominio: lógica, arquitectura y ADRs",
+        "Deployment units; PRFAQ opcional para contexto"
+      ]
+    },
+    {
+      "label": "Tipos de proyecto",
+      "children": [
+        "Green-field: producto o sistema nuevo",
+        "Brown-field: entender el dominio existente y extenderlo"
+      ]
+    },
+    {
+      "label": "Beneficios",
+      "children": [
+        "Más velocidad y entrega temprana",
+        "Más tiempo para innovar",
+        "Calidad alineada con objetivos de negocio",
+        "Respuesta rápida al feedback del mercado",
+        "Menos tareas rutinarias para desarrolladores"
+      ]
+    },
+    {
+      "label": "BDD, SDD y TDD",
+      "children": [
+        "BDD: comportamientos compartidos; útil para reglas de negocio",
+        "SDD: especificación primero; útil para alcance e interfaces claros",
+        "TDD: prueba antes del código; útil para feedback y regresiones",
+        "Se pueden combinar según el contexto y el riesgo"
+      ]
+    },
+    {
+      "label": "Cuándo usar AI-DLC",
+      "children": [
+        "Al integrar IA en planificación, construcción y operación",
+        "En green-field y brown-field",
+        "Con validación humana e iteración continua"
+      ]
+    }
+  ]
+}
