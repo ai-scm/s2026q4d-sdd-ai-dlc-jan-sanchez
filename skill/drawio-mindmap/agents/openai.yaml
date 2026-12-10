@@ -1,0 +1,4 @@
+interface:
+  display_name: "Draw.io Mind Map"
+  short_description: "Convierte resúmenes en mapas mentales editables"
+  default_prompt: "Usa $drawio-mindmap para convertir mi resumen en un mapa mental editable de Draw.io."
