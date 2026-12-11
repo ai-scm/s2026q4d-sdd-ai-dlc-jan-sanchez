@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registro y feedback del taller</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Registro y feedback<br>del taller</h1>
+      <p>Registra tu asistencia o comparte cómo te fue en el taller.</p>
+    </header>
+
+    <div class="forms">
+      <section class="card" aria-labelledby="registrationTitle">
+        <h2 id="registrationTitle">Registrar asistencia</h2>
+        <form id="registrationForm" action="/api/registrations" method="post" novalidate>
+          <div>
+            <label for="name">Nombre <span class="optional">(obligatorio)</span></label>
+            <input id="name" name="name" autocomplete="name" required aria-describedby="nameError">
+            <p id="nameError" class="field-error"></p>
+          </div>
+          <div>
+            <label for="email">Correo electrónico <span class="optional">(opcional)</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" aria-describedby="emailError">
+            <p id="emailError" class="field-error"></p>
+          </div>
+          <div>
+            <label for="role">Rol <span class="optional">(opcional)</span></label>
+            <input id="role" name="role" aria-describedby="roleError">
+            <p id="roleError" class="field-error"></p>
+          </div>
+          <button type="submit">Guardar registro</button>
+          <p data-status role="status"></p>
+        </form>
+      </section>
+
+      <section class="card" aria-labelledby="feedbackTitle">
+        <h2 id="feedbackTitle">Calificar el taller</h2>
+        <form id="feedbackForm" action="/api/feedback" method="post" novalidate>
+          <div>
+            <label for="rating">Calificación <span class="optional">(obligatoria)</span></label>
+            <select id="rating" name="rating" required aria-describedby="ratingError">
+              <option value="">Selecciona del 1 al 5</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+            </select>
+            <p id="ratingError" class="field-error"></p>
+          </div>
+          <div>
+            <label for="comment">Comentario <span class="optional">(opcional)</span></label>
+            <textarea id="comment" name="comment" aria-describedby="commentError"></textarea>
+            <p id="commentError" class="field-error"></p>
+          </div>
+          <button type="submit">Enviar feedback</button>
+          <p data-status role="status"></p>
+        </form>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
